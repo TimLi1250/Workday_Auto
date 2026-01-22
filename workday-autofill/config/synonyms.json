@@ -1,0 +1,12 @@
+{
+  "First Name": "firstName",
+  "Last Name": "lastName",
+  "Email Address": "email",
+  "Email": "email",
+  "Phone": "phone",
+  "Phone Number": "phone",
+  "City": "city",
+  "State": "state",
+  "Postal Code": "postalCode",
+  "ZIP": "postalCode"
+}
